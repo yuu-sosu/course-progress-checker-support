@@ -1,0 +1,46 @@
+name: 不具合報告
+description: アプリで起きた問題を報告します
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご報告ありがとうございます。この内容は公開されます。氏名、学生番号、WAKABAのID・パスワードなどの個人情報は記載しないでください。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 起きたこと
+      description: どのような問題が起きたかを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: 問題が起きるまでの操作を順番に書いてください。
+      placeholder: |
+        1. 科目一覧を開く
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待していた動作
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: アプリのバージョン
+      placeholder: 例：1.0.0
+  - type: input
+    id: ios-version
+    attributes:
+      label: iPhoneとiOSのバージョン
+      placeholder: 例：iPhone 15 / iOS 26.0
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足
+      description: 画像を添付する場合は、科目名や個人情報が写っていないことを確認してください。

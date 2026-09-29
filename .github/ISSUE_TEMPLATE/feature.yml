@@ -1,0 +1,26 @@
+name: 改善・機能の提案
+description: 使いやすさの改善や新しい機能を提案します
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご提案ありがとうございます。この内容は公開されます。氏名、学生番号、WAKABAのID・パスワードなどの個人情報は記載しないでください。
+  - type: textarea
+    id: situation
+    attributes:
+      label: 困っていること・利用場面
+      description: どのような場面で必要かを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望する改善
+      description: どのようになると使いやすいかを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: 補足
