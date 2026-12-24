@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "platform": "ios",
+  "distribution": "app-store",
+  "bundleIdentifier": "com.yuusosu.courseprogresschecker",
+  "latestVersion": "1.0.1",
+  "minimumSupportedVersion": "1.0.1",
+  "minimumOsVersion": "16.4",
+  "enforcementEnabled": false,
+  "storeUrl": "https://apps.apple.com/jp/app/id6817348846",
+  "message": "通信検証用の情報です。実際の公開状況とは異なります。"
+}
