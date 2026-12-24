@@ -61,3 +61,5 @@ curl -i https://yuu-sosu.github.io/course-progress-checker-support/updates/ios.j
 
 配信前はURLが404になる。配信後にHTTP 200・JSON本文・Cache-Controlを確認する。
 強制案内の画面テストにはアプリの開発用プレビューまたは検証用配信元を使い、一般公開JSONは使わない。
+
+実際の取得・判定・必須化解除は、[通信検証用JSONの手順](verification/README.md)に従って専用パスと専用ビルドで確認する。
