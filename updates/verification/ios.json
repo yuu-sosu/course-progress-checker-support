@@ -3,10 +3,10 @@
   "platform": "ios",
   "distribution": "app-store",
   "bundleIdentifier": "com.yuusosu.courseprogresschecker",
-  "latestVersion": "1.0.1",
-  "minimumSupportedVersion": "1.0.1",
+  "latestVersion": "1.0.3",
+  "minimumSupportedVersion": "1.0.2",
   "minimumOsVersion": "16.4",
   "enforcementEnabled": false,
   "storeUrl": "https://apps.apple.com/jp/app/id6817348846",
-  "message": "通信検証用の情報です。実際の公開状況とは異なります。"
+  "message": "更新案内の通信テストです。1.0.3はテスト用の表示です。「あとで」で閉じて通常利用できます。"
 }
