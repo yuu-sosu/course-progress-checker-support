@@ -6,7 +6,7 @@
   "latestVersion": "1.0.3",
   "minimumSupportedVersion": "1.0.3",
   "minimumOsVersion": "16.4",
-  "enforcementEnabled": false,
+  "enforcementEnabled": true,
   "storeUrl": "https://apps.apple.com/jp/app/id6817348846",
-  "message": "必須化解除の通信テストです。「再確認」で必須状態を解除できます。1.0.3はテスト用の表示です。案内は「あとで」で閉じられます。"
+  "message": "通信失敗時の復帰テストです。機内モードとWi-Fiオフで「再確認」を押す手順を確認します。1.0.3はテスト用の表示で、インストールは不要です。"
 }
