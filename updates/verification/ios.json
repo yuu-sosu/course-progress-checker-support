@@ -6,7 +6,7 @@
   "latestVersion": "1.0.3",
   "minimumSupportedVersion": "1.0.3",
   "minimumOsVersion": "16.4",
-  "enforcementEnabled": true,
+  "enforcementEnabled": false,
   "storeUrl": "https://apps.apple.com/jp/app/id6817348846",
-  "message": "必須更新の通信テストです。1.0.3はテスト用の表示です。ストアでのインストールは不要です。確認後に検証用の必須化を解除します。"
+  "message": "必須化解除の通信テストです。「再確認」で必須状態を解除できます。1.0.3はテスト用の表示です。案内は「あとで」で閉じられます。"
 }
